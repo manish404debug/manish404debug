@@ -148,8 +148,10 @@ Developing a platform focused on simplifying repair-service discovery and manage
 
 ## GitHub Statistics
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=manish404debug&show_icons=true&hide_border=true&theme=transparent&rank_icon=github](https://github-readme-stats.vercel.app/api?username=manish404debug\&show_icons=true\&hide_border=true\&theme=transparent\&rank_icon=github)" height="165" alt="GitHub statistics" />   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=manish404debug&layout=compact&hide_border=true&theme=transparent](https://github-readme-stats.vercel.app/api/top-langs/?username=manish404debug\&layout=compact\&hide_border=true\&theme=transparent)" height="165" alt="Most used languages" /> \</p>
-
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=manish404debug&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" height="165" alt="GitHub statistics" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=manish404debug&layout=compact&hide_border=true&theme=transparent" height="165" alt="Most used languages" />
+</p>
 ---
 
 ## Let's Connect
@@ -158,10 +160,10 @@ Developing a platform focused on simplifying repair-service discovery and manage
 
 ---
 
-\<p align="center">
+<p align="center">
 &#x20; \<i>"Building things, solving problems, and learning something new every day."\</i>
-\</p>
+</p>
 
-\<p align="center">
+<p align="center">
 &#x20; \<sub>Thanks for visiting my profile!\</sub>
-\</p>
+</p>
